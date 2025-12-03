@@ -1,0 +1,6 @@
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.csproj.AssemblyReference.cache
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.GeneratedMSBuildEditorConfig.editorconfig
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.AssemblyInfoInputs.cache
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.AssemblyInfo.cs
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.csproj.CoreCompileInputs.cache
+/home/manusys/projetos/dotnet/miminal-api/obj/Debug/net6.0/miminal-api.MvcApplicationPartsAssemblyInfo.cache
